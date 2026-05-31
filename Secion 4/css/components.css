@@ -1,0 +1,67 @@
+* {
+    margin: 10 px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.centrar-texto{
+    text-align: center;
+}
+
+.profile-card { 
+    background-color: #e0e7ff;
+    padding: 24px; 
+    border-radius: 16px;
+}
+.profile-card__title { 
+    color: #1d4ed8;
+}
+.profile-card--featured { 
+    border: 2px solid #1d4ed8;
+    margin: 16px;
+}
+.button {
+    padding: 10px 16px;
+    border-radius: 12px;
+    border: none;
+}
+.button-primary {
+    background-color: #1d4ed8;
+    color: white;
+}
+.button-large {
+    font-size: 18px;
+    padding: 14px 22px;
+}
+[disabled] {
+    background-color: #d1d5db;
+    color: #6b7280;
+    cursor: not-allowed;
+}
+a[href^="https://"] {
+    color: #251580;
+}
+a[href$=".pdf"] {
+    color: #dc2626;
+    font-weight: bold;
+}
+.skills li:first-child {
+    font-weight: bold;
+}
+.skills li:first-child {
+    font-weight: bold;
+}
+.skills li:last-child {
+    color: #f97316;
+}
+.bordes{
+    border: 2px solid #1d4ed8;
+    border-radius: 12px;
+    background-color: #e0e7ff;
+    margin: 16px;
+    padding: 20px;
+}
+@import url("buttons.css");
+@media (max-width: 640px) {
+    .card { padding: 16px; }
+    nav { display: block; }
+}
